@@ -11,15 +11,10 @@ Full-stack software developer based in Córdoba, Argentina, currently building a
 * **What I Built:** A full-stack personal finance web app for cross-currency (ARS/USD) expense tracking and balance management.
 * **Key Technical Decision:** Structured the backend with Clean Architecture to keep financial calculations strictly decoupled from external exchange-rate APIs, paired with a TypeScript/Next.js frontend built for fast daily logging.
 
-#### **CheCash** — *[Pending your confirmation]* ([Web](https://github.com/giuliRicca/checash-web) · [API](https://github.com/giuliRicca/checash-api))
-* **The Problem:** *[Add 1 sentence on the problem CheCash solves]*
-* **What I Built:** A decoupled full-stack application with a Python backend API and TypeScript web client.
-* **Key Technical Decision:** *[Add 1 specific architecture or feature decision]*
-
-#### **[FLAGGED FOR APPROVAL: De Eso Se Trata]** — Bilingual Podcast Platform & Virtual Campus *(Private Repo)*
+#### **De Eso Se Trata** — Bilingual Podcast Platform & Virtual Campus ([Live Site](https://deesosetrata.com/) · *Private Repo*)
 * **The Problem:** Needed a unified platform to publish bilingual podcast content, manage online courses, and handle client/student access without juggling disconnected third-party tools.
-* **What I Built:** A custom TypeScript web platform, publishing API, virtual campus, and backend admin panel.
-* **Key Technical Decision:** Built a centralized admin and publishing workflow to manage bilingual content, courses, and client permissions from a single system.
+* **What I Built:** A custom TypeScript web platform featuring a public podcast site, a private virtual campus for courses, and a dedicated backend admin panel and publishing API.
+* **Key Technical Decision:** Built a centralized admin and publishing workflow to manage bilingual content, courses, and client permissions from a single backend rather than stitching together separate CMS and LMS plugins.
 
 ---
 
